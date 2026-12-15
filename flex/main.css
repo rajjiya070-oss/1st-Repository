@@ -1,0 +1,21 @@
+.comtener{
+    background-color: deepskyblue;
+    width: 800px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    column-gap: 10px;
+    /* justify-content: center; */
+    align-items: center;
+    flex-flow: row wrap;
+    
+}
+.iteam{
+    background-color: rgb(102, 210, 210);
+    height: 100px;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
